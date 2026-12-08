@@ -5,10 +5,10 @@ Script de automação para Blox Fruits com interface própria, modo seguro e wat
 ## Uso
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/SEU_USER/bf-suite/main/bf_suite.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/scripts-blox/bf-suite/main/bf_suite.lua"))()
 ```
 
-Troque `SEU_USER` pelo seu usuário. Se o executor estiver servindo cache velho, adicione `?v=4` ao fim da URL.
+Se o executor estiver servindo cache velho, adicione `?v=4` ao fim da URL.
 
 ## Recursos
 
